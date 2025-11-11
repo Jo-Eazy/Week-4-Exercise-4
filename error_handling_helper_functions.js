@@ -95,18 +95,18 @@ const ArrayHelpers = {
 };
 
 //Building Blocks to execute code (uncomment)
-console.log(validateUserInput('Hi', {type: 'string', minLength: 3}));
-console.log(errorDemonstrator());
-console.log(errorDemonstrator(""));
-console.log(errorDemonstrator(NaN));
-console.log(errorDemonstrator(null));
-console.log(errorDemonstrator("hello"));
-console.log(StringHelpers.capitalize('hello'));
-console.log(StringHelpers.reverse('abc'));
-console.log(StringHelpers.isPalindrome('racecar'));
-console.log(StringHelpers.truncate('hello world', 5));
-console.log(ArrayHelpers.max([1,2,3,4]));
-console.log(ArrayHelpers.min([1,2,3,4]));
-console.log(ArrayHelpers.average([1,2,3]));
-console.log(ArrayHelpers.unique([1,1,2,3,2]));
-console.log(ArrayHelpers.chunk([1,2,3,4,5], 2));
+//console.log(validateUserInput('Hi', {type: 'string', minLength: 3}));
+//console.log(errorDemonstrator());
+//console.log(errorDemonstrator(""));
+//console.log(errorDemonstrator(NaN));
+//console.log(errorDemonstrator(null));
+//console.log(errorDemonstrator("hello"));
+//console.log(StringHelpers.capitalize('hello'));
+//console.log(StringHelpers.reverse('abc'));
+//console.log(StringHelpers.isPalindrome('racecar'));
+//console.log(StringHelpers.truncate('hello world', 5));
+//console.log(ArrayHelpers.max([1,2,3,4]));
+//console.log(ArrayHelpers.min([1,2,3,4]));
+//console.log(ArrayHelpers.average([1,2,3]));
+//console.log(ArrayHelpers.unique([1,1,2,3,2]));
+//console.log(ArrayHelpers.chunk([1,2,3,4,5], 2));
